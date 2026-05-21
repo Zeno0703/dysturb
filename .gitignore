@@ -1,0 +1,70 @@
+# ========================
+# Build Artifacts & Dependencies
+# ========================
+target/
+build/
+bin/
+out/
+.kotlin/
+.lens/
+
+# Keep Maven Wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# Language Specifics
+*.class
+*.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ========================
+# Python (CLI)
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# ========================
+# Data & Research Artifacts
+# ========================
+# Prevents database and result leakage
+research/data/
+research/analysis_results/
+examples/
+
+# ========================
+# IDEs & Editors
+# ========================
+# IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
